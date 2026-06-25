@@ -18,6 +18,6 @@ Public Class Session
     Public Shared PremisesState As String = ""
     Public Shared PremisesVAT As Double = 0
 	Public Shared PremisesPeriodEnd As String = ""
-	Public Shared git2 As String
+	Public Shared git3 As String
 
 End Class
