@@ -1,4 +1,4 @@
-﻿Public Class Session
+Public Class Session
     Public Shared UserLogin As String = ""
     Public Shared UserComputer As String = ""
     Public Shared UserType As Integer = 99
@@ -17,6 +17,7 @@
     Public Shared PremisesText As String = ""
     Public Shared PremisesState As String = ""
     Public Shared PremisesVAT As Double = 0
-    Public Shared PremisesPeriodEnd As String = ""
+	Public Shared PremisesPeriodEnd As String = ""
+	Public Shared git As String
 
 End Class
