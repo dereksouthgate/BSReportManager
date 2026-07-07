@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\derek\\Dropbox\\VS2022\\Development\\BSReportManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9691D15-D4A4-400B-A4CA-9F6DCA7DBE19}|BSReportManager\\BSReportManager.vbproj|c:\\users\\derek\\dropbox\\vs2022\\development\\bsreportmanager\\bsreportmanager\\session.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{A9691D15-D4A4-400B-A4CA-9F6DCA7DBE19}|BSReportManager\\BSReportManager.vbproj|solutionrelative:bsreportmanager\\session.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9691D15-D4A4-400B-A4CA-9F6DCA7DBE19}|BSReportManager\\BSReportManager.vbproj|C:\\Users\\derek\\Dropbox\\VS2022\\Development\\BSReportManager\\bsreportmanager\\bsreports.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{A9691D15-D4A4-400B-A4CA-9F6DCA7DBE19}|BSReportManager\\BSReportManager.vbproj|solutionrelative:bsreportmanager\\bsreports.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Session.vb",
+              "DocumentMoniker": "C:\\Users\\derek\\Dropbox\\VS2022\\Development\\BSReportManager\\BSReportManager\\Session.vb",
+              "RelativeDocumentMoniker": "BSReportManager\\Session.vb",
+              "ToolTip": "C:\\Users\\derek\\Dropbox\\VS2022\\Development\\BSReportManager\\BSReportManager\\Session.vb",
+              "RelativeToolTip": "BSReportManager\\Session.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-25T14:35:56.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BSReports.xsd",
+              "DocumentMoniker": "C:\\Users\\derek\\Dropbox\\VS2022\\Development\\BSReportManager\\BSReportManager\\BSReports.xsd",
+              "RelativeDocumentMoniker": "BSReportManager\\BSReports.xsd",
+              "ToolTip": "C:\\Users\\derek\\Dropbox\\VS2022\\Development\\BSReportManager\\BSReportManager\\BSReports.xsd",
+              "RelativeToolTip": "BSReportManager\\BSReports.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-04-15T15:26:36.767Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

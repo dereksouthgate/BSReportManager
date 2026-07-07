@@ -1,0 +1,11 @@
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\bin\Release\BSReportManager.exe.config
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\bin\Release\BSReportManager.exe
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\bin\Release\BSReportManager.XmlSerializers.dll
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\bin\Release\BSReportManager.pdb
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\bin\Release\BSReportManager.xml
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\obj\Release\BSReportManager.Resources.resources
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\obj\Release\BSReportManager.vbproj.GenerateResource.Cache
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\obj\Release\BSReportManager.exe
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\obj\Release\BSReportManager.xml
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\obj\Release\BSReportManager.pdb
+C:\Users\Derek\Dropbox\Southecom\VisualStudio\BSReportManager\BSReportManager\obj\Release\BSReportManager.XmlSerializers.dll
